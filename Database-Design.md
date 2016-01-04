@@ -7,7 +7,7 @@
 - Campus
 - Academy
 
-### tag
+### tags
 
 - ObjectId
 - CourseId -> courses.ObjectId
@@ -51,4 +51,4 @@
 
 ### logs
 
-- ::TODO
+- TODO
