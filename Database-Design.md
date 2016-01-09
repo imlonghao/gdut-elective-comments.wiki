@@ -1,7 +1,7 @@
 ### courses
 
 - ObjectId
-- TeacherId -> teachers.ObjectId
+- TeacherName
 - Name
 - Type
 - Campus
@@ -14,20 +14,6 @@
 - Name
 - StudentId
 - Time
-
-### teachers
-
-- ObjectId
-- Name
-- Sex
-- Phone
-- Email
-- Academy
-- Department
-- Background
-- Bachelor
-- Title
-- Direction
 
 ### comments
 
