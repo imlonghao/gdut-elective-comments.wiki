@@ -29,7 +29,6 @@
 - ObjectId
 - CourseId -> courses.Id
 - StudentId
-- NickName
 - CheckIn
 - FinalTestType
 - Mark
