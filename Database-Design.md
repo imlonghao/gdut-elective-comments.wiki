@@ -12,7 +12,7 @@
 
 - ObjectId
 - CourseId -> courses.ObjectId
-- Name
+- Content
 - StudentId
 - Time
 
