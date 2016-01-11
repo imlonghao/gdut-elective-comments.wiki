@@ -6,6 +6,7 @@
 - Type
 - Campus
 - Academy
+- isPub
 
 ### tags
 
