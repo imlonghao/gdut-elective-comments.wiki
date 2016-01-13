@@ -8,14 +8,6 @@
 - Academy
 - isPub
 
-### tags
-
-- ObjectId
-- CourseId -> courses.ObjectId
-- Content
-- StudentId
-- Time
-
 ### comments
 
 - ObjectId
@@ -26,6 +18,7 @@
 - CheckIn
 - FinalTestType
 - Mark
+- Tags
 - Time
 
 ### logs
